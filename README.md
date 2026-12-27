@@ -45,7 +45,7 @@ APK: https://github.com/techgymjp/kumano/releases/latest/download/kumano.apk
 | 全画面 | はじめる、続ける、タイトルへ、結果画面から走り直すとき |
 | リワード | 力尽きたときに見ると、少し手前から体力満タンで復活（1回の挑戦で5回まで） |
 
-広告ユニットの ID は `js/ads.js` の `production`、AdMob のアプリ ID は `android/app/src/main/res/values/strings.xml` に入れます。ID が空の広告は、Google Play 用のビルドでは出ません。
+広告ユニットの ID は `js/ads.js` の `production`、AdMob のアプリ ID は `android/app/src/main/res/values/strings.xml` に入れます。動作確認用の APK では常にテスト広告、Google Play 用のビルドでは本番の広告が出ます。
 
 GitHub Secrets に `ANDROID_KEYSTORE_BASE64`、`ANDROID_KEYSTORE_PASSWORD`、`ANDROID_KEY_ALIAS`、`ANDROID_KEY_PASSWORD` を登録すると、Google Play 用の署名付き AAB も作ります。
 
