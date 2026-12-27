@@ -72,6 +72,6 @@ export const STAGES = [
  S({ name:'那智の滝', kana:'なちのたき', route:'中辺路 終着', season:0, tod:'昼', wx:'晴れ', note:'落差133m。朱の三重塔と桜の向こうに、神の滝。',
   zen:'4a8ac8', hor:'d2e4ea', sun:'fff4de', sunI:3.6, el:48, az:-60, hs:'cfe0ee', hg:'5c6040', hI:1.65, fog:'c4d6d8', fd:.0014, cloud:.4, haze:.9, mBase:-10, mAmp:330, mL:1.1, mR:1.1,
   L:[-5,9,0,.7], R:[-7,10,0,.7], ground:[.3,.1,.2,.4], path:[.1,.9,0,0], pave:.9, rise:.01, curv:0, trees:{sakura:4,broad:4}, tn:7, under:{bush:30,grass:40,flower:16,fern:14,rock:4}, posts:1,
-  music:'bgm_run', amb:{amb_fall:.8,amb_bird:.5}, haz:{road:1,rock:3,gapB:1,bear:1,branch:1,wet:1}, part:'petal', sights:[{at:.42,u:-20,t:'nachisha',n:'熊野那智大社'},{at:1,u:0,t:'nachi',n:'那智の滝'},{at:1,u:0,t:'pagoda',n:'青岸渡寺 三重塔'}] }),
+  music:'bgm_run', amb:{amb_fall:.8,amb_bird:.5}, haz:{road:1,rock:3,gapB:1,bear:1,branch:1,wet:1}, part:'petal', sights:[{at:.42,u:-20,t:'nachisha',n:'熊野那智大社'},{at:1,u:0,t:'nachi',n:'那智の滝'},{at:.8,u:0,t:'pagoda',n:'青岸渡寺 三重塔'}] }),
 ];
 export const LEN = 280;
