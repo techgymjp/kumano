@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<title>熊野古道 猿走り</title>
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,user-scalable=no">
+<meta name="description" content="猿になって熊野古道をひたすら走る3Dゲーム。苔の道、果無集落、大峯の稜線、熊野本宮大社、那智の滝へ。">
+<meta property="og:type" content="website"><meta property="og:title" content="熊野古道 猿走り"><meta property="og:description" content="猿になって熊野古道をひたすら走る3Dゲーム。">
+<meta property="og:url" content="https://techgymjp.github.io/kumano/"><meta property="og:image" content="https://techgymjp.github.io/kumano/assets/ogp.jpg"><meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#14201a"><link rel="icon" href="assets/icon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Yuji+Syuku&family=Zen+Kaku+Gothic+New:wght@500;700&display=swap" media="print" onload="this.media='all'">
+<link rel="stylesheet" href="style.css">
+<script type="importmap">{"imports":{"three":"./vendor/three.module.min.js"}}</script>
+</head>
+<body class="loading">
+<canvas id="c"></canvas><div id="vig"></div>
+
+<div id="hud" hidden>
+  <div class="tl"><div id="hearts" aria-label="体力"></div><div class="st"><b id="hName"></b><span id="hWx"></span></div></div>
+  <div class="tr"><div class="num"><b id="hDist">0</b><small>m</small></div><div class="num mk"><i></i><b id="hMikan">0</b></div></div>
+  <button id="bPause" class="ic" aria-label="一時停止"><svg viewBox="0 0 24 24"><path d="M7 5h3v14H7zM14 5h3v14h-3z"/></svg></button>
+  <div id="card"><p id="cSub"></p><h2 id="cName"></h2><p id="cNote"></p></div>
+  <div id="warn"></div><div id="msg"></div><div id="cap"></div>
+</div>
+
+<main id="title" class="scr">
+  <h1><span>熊野古道</span><span>猿走り</span></h1>
+  <div class="menu"><div id="load"><div id="bar"></div></div><button id="bStart" class="main" disabled>読み込み中</button><button id="bHow">遊び方</button></div>
+</main>
+
+<section id="how" class="scr sheet" hidden>
+  <div class="in"><h2>遊び方</h2>
+  <p>猿は自動で走ります。左右によけ、跳び、枝をつかんで那智の滝をめざします。</p>
+  <dl id="keys"></dl>
+  <ul>
+    <li><b>枝</b>跳んで白い紙垂のさがった枝にふれると、ぶら下がります。前へ振れた瞬間にもう一度跳ぶと、ずっと遠くへ飛べます。</li>
+    <li><b>濡れた岩</b>黒く光る岩は滑ります。止まれず、横にも動きにくくなります。岩の上に着地すると転びます。</li>
+    <li><b>車</b>道路では車が横切ります。手前で止まるか、すき間を抜けてください。はねられると終わりです。</li>
+    <li><b>熊</b>ふれると命はありません。早めに横へよけてください。熊鈴を持っていれば、熊が一度だけ逃げます。</li>
+    <li><b>岩・倒木・崖</b>ぶつかる、落ちると体力が1つ減ります。3つなくなると終わりです。</li>
+    <li><b>拾い物</b>みかん20個か、めはりずしで体力が1つ回復。八咫烏にふれると、しばらく空を運んでくれます。</li>
+  </ul>
+  <p class="s">全16区間。那智の滝に着くと次の周に入り、季節が一つ進みます。道順はゲーム用につないだもので、実際の順路とは異なります。</p>
+  <button id="bBack" class="main">戻る</button></div>
+</section>
+
+<section id="pause" class="scr sheet" hidden><div class="in small"><h2>一時停止</h2><button id="bResume" class="main">続ける</button><button id="bMute">音を消す</button><button id="bQuit">タイトルへ</button></div></section>
+
+<section id="result" class="scr" hidden><div class="in">
+  <h2 id="rTitle"></h2><p id="rSub"></p>
+  <div class="big"><b id="rDist"></b><small>m</small></div>
+  <p id="rBest"></p>
+  <dl class="res"><div><dt>到達</dt><dd id="rStage"></dd></div><div><dt>みかん</dt><dd id="rMikan"></dd></div><div><dt>見た景色</dt><dd id="rSight"></dd></div></dl>
+  <button id="bAgain" class="main"></button><button id="bShare" class="share">シェアする</button><button id="bFirst">最初から走る</button>
+</div></section>
+<script type="module" src="js/main.js"></script>
+</body>
+</html>
