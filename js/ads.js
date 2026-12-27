@@ -2,7 +2,7 @@
 // 本番の ID が空の種類は、本番ビルドでは出さない
 const UNITS = {
   test: { interstitial: 'ca-app-pub-3940256099942544/1033173712', rewarded: 'ca-app-pub-3940256099942544/5224354917', banner: 'ca-app-pub-3940256099942544/9214589741' },
-  production: { interstitial: '', rewarded: '', banner: '' },
+  production: { interstitial: '', rewarded: '', banner: 'ca-app-pub-6411535997477460/2639076825' },
 };
 const RETRY = 20000, cap = window.Capacitor, native = !!cap?.isNativePlatform?.(), A = native ? cap.Plugins?.AdMob : null;
 const testing = window.AD_MODE !== 'production', ids = UNITS[testing ? 'test' : 'production'];
