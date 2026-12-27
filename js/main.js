@@ -1,6 +1,6 @@
 import * as THREE from 'three';
 import { EffectComposer } from '../vendor/pp/EffectComposer.js';
-import { RenderPass } from '../vendor/pp/RenderPass.js';
+import { ScenePass } from './post.js';
 import { UnrealBloomPass } from '../vendor/pp/UnrealBloomPass.js';
 import { OutputPass } from '../vendor/pp/OutputPass.js';
 import { STAGES, LEN, SEASON } from './stages.js';
@@ -12,12 +12,12 @@ const $ = i => document.getElementById(i), Q = new URLSearchParams(location.sear
 const TOUCH = matchMedia('(pointer:coarse)').matches || navigator.maxTouchPoints > 1, LOW = Q.has('q') ? Q.get('q') === 'low' : TOUCH, CALM = matchMedia('(prefers-reduced-motion:reduce)').matches;
 $('keys').innerHTML = (TOUCH ? [['左右にスワイプ', 'よける'], ['タップ・上にスワイプ', '跳ぶ。枝から放す'], ['押し続ける', '止まる']] : [['← →', 'よける'], ['スペース ↑', '跳ぶ。枝から放す'], ['↓', '押している間、止まる'], ['P', '一時停止'], ['M', '音を消す']]).map(([a, b]) => `<dt>${a}</dt><dd>${b}</dd>`).join('');
 // ---------- 描画の準備 ----------
-const renderer = new THREE.WebGLRenderer({ canvas: $('c'), antialias: false, powerPreference: 'high-performance', stencil: false }); renderer.toneMapping = THREE.ACESFilmicToneMapping; renderer.shadowMap.enabled = !LOW; renderer.shadowMap.type = THREE.PCFSoftShadowMap; renderer.info.autoReset = true;
+const renderer = new THREE.WebGLRenderer({ canvas: $('c'), antialias: false, powerPreference: 'high-performance', stencil: false }); renderer.toneMapping = THREE.CustomToneMapping; renderer.shadowMap.enabled = !LOW; renderer.shadowMap.type = THREE.PCFSoftShadowMap; renderer.info.autoReset = true;
 const scene = new THREE.Scene(), camera = new THREE.PerspectiveCamera(62, 1, .15, 5200); let composer = null, ratio = Math.min(devicePixelRatio || 1, LOW ? 1.3 : 1.6), world, track;
 if (Q.has('dpr')) ratio = +Q.get('dpr');
 function size() { const w = innerWidth, h = innerHeight; camera.aspect = w / h; camera.userData.fov = w < h ? 74 : 60; renderer.setPixelRatio(ratio); renderer.setSize(w, h, false); composer?.setPixelRatio(ratio); composer?.setSize(w, h); if (world) world.pu.px.value = h * ratio * .8; }
 addEventListener('resize', size);
-if (!LOW) { composer = new EffectComposer(renderer, new THREE.WebGLRenderTarget(4, 4, { type: THREE.HalfFloatType, samples: 4 })); composer.addPass(new RenderPass(scene, camera)); composer.addPass(new UnrealBloomPass(new THREE.Vector2(256, 256), .16, .55, 1.1)); composer.addPass(new OutputPass()); }
+if (!LOW) { composer = new EffectComposer(renderer, new THREE.WebGLRenderTarget(4, 4, { type: THREE.HalfFloatType })); composer.addPass(new ScenePass(scene, camera, U)); composer.addPass(new UnrealBloomPass(new THREE.Vector2(256, 256), .16, .55, 1.1)); composer.addPass(new OutputPass()); }
 // ---------- 状態 ----------
 let state = 'load', time = 0, monkey, bears = [], cars = {}, crowM, mikanM, blobs = [], picks = new Map(), god = false, bot = false, shake = 0, camP = new THREE.Vector3(), camL = new THREE.Vector3(), camInit = true, best = 0, seen = new Set(), slow = 1; try { best = +localStorage.kumanoBest || 0; } catch {}
 const p = {}, v1 = new THREE.Vector3(), v2 = new THREE.Vector3(), O = new THREE.Object3D(), run = { lap: 0, hearts: 3, mikan: 0, suzu: false, stage: -1, total: 0 };
@@ -144,12 +144,12 @@ function frame(dt) {
   if (state !== 'pause') { const live = state === 'play' || state === 'title'; if (live) { const sl = p.mode === 'dead' ? .55 : 1; acc += dt * sl; while (acc >= STEP) { acc -= STEP; time += STEP; if (state === 'title' || bot) drive(); step(STEP); if (state === 'title' && p.s > track.len - 60) { reset(0); } } } else { time += dt; p.t += dt; } pose(dt); stageCheck(dt); cam(dt); world.update(p.s, 1); }
   world.frame(p.s, camera, monkey.root.position, state === 'pause' ? 0 : dt, time); renderer.toneMappingExposure = world.exposure; composer ? composer.render(dt) : renderer.render(scene, camera);
 }
-function adapt(raw) { if (raw > .25 || Q.has('dpr')) return; if (++warm < 90) return; acc2 += raw; if (++fr < 50) return; const m = acc2 / fr; fr = 0; acc2 = 0; const min = LOW ? .7 : .8; if (m > 1 / 46) { if (ratio > min) { ratio = Math.max(min, ratio * .85); size(); } else if (composer && m > 1 / 32) { composer = null; size(); } else if (renderer.shadowMap.enabled && m > 1 / 32) { renderer.shadowMap.enabled = false; world.sun.castShadow = false; } else if (world.view > 4) world.view--; } } let acc2 = 0;
+function adapt(raw) { if (raw > .25 || Q.has('dpr')) return; if (++warm < 90) return; acc2 += raw; if (++fr < 50) return; const m = acc2 / fr; fr = 0; acc2 = 0; const min = LOW ? .7 : .8; if (m > 1 / 46) { if (ratio > min) { ratio = Math.max(min, ratio * .85); size(); } else if (composer?.passes[0].ao) { composer.passes[0].ao = false; } else if (composer && m > 1 / 32) { composer = null; size(); } else if (renderer.shadowMap.enabled && m > 1 / 32) { renderer.shadowMap.enabled = false; world.sun.castShadow = false; } else if (world.view > 4) world.view--; } } let acc2 = 0;
 // ---------- 起動 ----------
 (async () => {
   try { await Promise.race([Promise.all([document.fonts.load('40px "Yuji Syuku"', '熊野古道世界遺産'), document.fonts.load('700 16px "Zen Kaku Gothic New"', '遊び方')]), new Promise(r => setTimeout(r, 2500))]); } catch {}
   await loadAll(renderer, LOW, f => $('bar').style.width = f * 90 + '%'); await new Promise(r => setTimeout(r, 30));
-  initMaterials(LOW); initGeos(); world = new World(scene, LOW); world.onThunder = () => audio.play('thunder', .8);
+  initMaterials(LOW); initGeos(); world = new World(scene, LOW); if (!LOW) world.renderer = renderer; world.onThunder = () => audio.play('thunder', .8);
   monkey = beast('monkey', LOW); scene.add(monkey.root); for (let i = 0; i < 3; i++) { const b = beast('bear', LOW); b.root.visible = false; scene.add(b.root); bears.push(b); } for (const k of ['kei', 'sedan', 'red', 'truck', 'bus']) { cars[k] = [0, 1, 2, 3].map(() => { const c = car(k); if (LOW) c.traverse(o => o.castShadow = false); scene.add(c); return c; }); CAR[k] = cars[k][0].userData; }
   crowM = crow(); scene.add(crowM); mikanM = new THREE.InstancedMesh(G.mikan, M.gloss, 64); mikanM.frustumCulled = false; mikanM.castShadow = !LOW; scene.add(mikanM);
   if (LOW) { const c = document.createElement('canvas'); c.width = c.height = 64; const x = c.getContext('2d'), g = x.createRadialGradient(32, 32, 4, 32, 32, 31); g.addColorStop(0, 'rgba(0,0,0,.6)'); g.addColorStop(1, 'rgba(0,0,0,0)'); x.fillStyle = g; x.fillRect(0, 0, 64, 64); const m = new THREE.MeshBasicMaterial({ map: new THREE.CanvasTexture(c), transparent: true, depthWrite: false }), q = new THREE.PlaneGeometry(1, 1); q.rotateX(-Math.PI / 2); for (let i = 0; i < 4; i++) { const b = new THREE.Mesh(q, m); scene.add(b); blobs.push(b); } }

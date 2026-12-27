@@ -30,30 +30,6 @@ def strokes(base,cnt,cols,l,w,ang=None,blur=0):
                     m=(X+math.cos(a)*L/2,Y+math.sin(a)*L/2); d.line([(X,Y),m,(m[0]+math.cos(a+b)*L/2,m[1]+math.sin(a+b)*L/2)],fill=c,width=w)
     return np.asarray(im)/255.
 def shade(h,s): return np.clip(1+(h-np.roll(np.roll(h,3,0),2,1))*s,.45,1.5)
-# 杉の樹皮
-w=spec(beta=1.6)*5; a=warp(spec(beta=1.25,ax=.22,ay=3.2),w,0); b=warp(spec(beta=.9,ax=.3,ay=5),w,0)
-crack=ss(.35,1.5,a+.45*b); c=mix(C('5e4636'),C('9a8674'),n01(b)); c=mix(c,C('74604f'),n01(spec(beta=2)))
-c=mix(c,C('1d120d'),crack*.9)*shade(gaussian_filter(-a,1),.25)[...,None]
-lich=ss(1.1,1.7,spec(beta=1.3))*(1-crack); c=mix(c,C('b3bfae'),lich*.55); save('bark',c)
-# 石(花崗岩+地衣類+苔)
-def stone(mossy,name,base='77786f'):
-    f=spec(beta=1.1); g=spec(beta=.45); big=spec(beta=2)
-    c=mix(C('4c4e4a'),C('a3a297'),n01(f*.8+big*.5)); c=mix(c,C(base),.35)
-    c=c*(1+.13*g[...,None]); d,_=voro(40); cr=1-ss(0,2.2,(d[...,1]-d[...,0])); cr*=ss(-.2,.8,spec(beta=2))
-    c=mix(c,C('25261f'),cr*.6); c=mix(c,C('c9d2c6'),ss(1.2,1.6,spec(beta=1.2))*.7)
-    m=ss(mossy,mossy+.9,spec(beta=1.5)+.25*g); mg=mix(C('2e3f12'),C('7c8f2c'),n01(spec(beta=.7))); c=mix(c,mg,m*.92)
-    save(name,c*shade(f,.12)[...,None])
-stone(.4,'stone')
-# 岩壁(縦の割れ目)
-w=spec(beta=1.7)*13; d,i=voro(120,sx=1,sy=.38); tone=R.random(120)[i[...,0]]; e=warp(d[...,1]-d[...,0],w,w); f=spec(beta=1.3,ax=.7,ay=1.6)
-c=mix(C('5d5b57'),C('a19b90'),np.clip(warp(tone,w,w)*.6+n01(f)*.5,0,1)); c=mix(c,C('201f1c'),(1-ss(0,6,e))*.8*ss(-.6,1.1,spec(beta=1.8)))*(1+.1*spec(beta=.5)[...,None])
-c=mix(c,C('4a5426'),ss(.7,1.6,spec(beta=1.6))*.6); c=mix(c,C('2c2926'),ss(.8,2,warp(spec(beta=1.4,ax=.4,ay=5),w,0))*.6); save('rock',c*shade(f,.2)[...,None])
-# 地面
-b=mix(C('2b1d13'),C('4c3522'),n01(spec(beta=1.3))); c=strokes(b,9000,['7b5232','936a43','5b3a22','a27a4e','44301f','6e4a30'],16,1); c=strokes(c,350,['8c6b48','6b7034','a5723a','59401f'],9,4); c=c*(1+.1*spec(beta=1.4)[...,None]); save('litter',c)
-b=mix(C('665444'),C('9a8468'),n01(spec(beta=1.4))); d,i=voro(900); g=ss(5,2.5,d[...,0])*(R.random(900)[i[...,0]]>.55); c=mix(b,C('aaa294')*1.0,g*.7)
-c=mix(c,C('43362a'),ss(5,7,d[...,0])*.25); c=strokes(c,1300,['8a6240','5e4229','a88458'],12,1)*(1+.1*spec(beta=.6)[...,None]); save('path',c)
-b=mix(C('2a3a10'),C('566b1c'),n01(spec(beta=1.4))); d,i=voro(5000); b=b*(1.35-.09*np.clip(d[...,0],0,6))[...,None]; c=strokes(b,1800,['7e9430','97a540','3b4c14'],5,1); save('moss',c)
-b=mix(C('2c3a14'),C('4c5a22'),n01(spec(beta=1.5))); c=strokes(b,15000,['6d8033','8b9a48','4d6224','a3a35c','395019'],17,1); save('grass',c)
 # 樹冠(山の遠景、明度のみ)
 d,i=voro(520); t=R.uniform(.55,1,520)[i[...,0]]; h=np.clip(1-d[...,0]/17,0,1); c=(h**.7)*t; c=c*shade(h,1.6)*(1+.12*spec(beta=.4)); c=np.repeat((.12+.88*c)[...,None],3,2); c[...,1]=t; c[...,2]=n01(spec(beta=1.8)); save('forest',c,88)
 # ノイズ4種・水面法線
@@ -82,14 +58,21 @@ def twig(d,x,y,a,L,w,depth,f):
 def blob(): # 不規則な輪郭。中にも穴をあけて葉のかたまりに見せる
     k=[(R.uniform(.03,.13),R.random()*6.28) for _ in range(6)]; h=[(R.uniform(170,850),R.uniform(150,860),R.uniform(28,70)) for _ in range(9)]
     def ok(x,y):
-        a=math.atan2(y-500,x-512); r=math.hypot(x-512,y-500)/(400*(1+sum(m*math.sin((i+2)*a+p) for i,(m,p) in enumerate(k)))); return r<1 and R.random()>r**5*.8 and not any(math.hypot(x-u,y-v)<w for u,v,w in h)
+        a=math.atan2(y-500,x-512); r=math.hypot(x-512,y-500)/(400*(.88+sum(m*math.sin((i+2)*a+p) for i,(m,p) in enumerate(k)))); return r<1 and R.random()>r**5*.8 and not any(math.hypot(x-u,y-v)<w for u,v,w in h)
     return ok
 def broad():
     im=cell(); d=ImageDraw.Draw(im); ok=blob()
     def f(d,x,y,a):
-        for _ in range(2):
-            if ok(x,y): leaf(d,x,y,a+R.uniform(-1.5,1.5),R.uniform(56,92),R.uniform(26,40),col('ffffff',R.uniform(.42,1)))
-    for a in(-1.57,-2.05,-1.1,-2.6,-.54): twig(d,512,1000,a,R.uniform(600,690)*(1 if abs(a+1.57)<.8 else .75),10,2,f)
+        for _ in range(5):
+            u,v=x+R.normal(0,20),y+R.normal(0,20)
+            if ok(u,v): L.append((u,v,a+R.uniform(-1.6,1.6),R.uniform(34,58)))
+    L=[]
+    for a in(-1.57,-2.05,-1.1,-2.6,-.54): twig(d,512,1000,a,R.uniform(600,690)*(1 if abs(a+1.57)<.8 else .75),9,2,f)
+    R.shuffle(L)
+    for i,(x,y,a,l) in enumerate(L): # 奥は暗く、手前は明るく。葉脈で左右の明暗を分ける
+        v=(.26+.7*(i/len(L))**1.3)*R.uniform(.82,1.12); w=l*R.uniform(.4,.5); t=(R.uniform(.94,1.05),1,R.uniform(.82,1)); q=lambda k: tuple(int(min(1,k*z)*255) for z in t)+(255,)
+        leaf(d,x,y,a,l,w,q(v),False); n=(math.cos(a),math.sin(a)); m=(-n[1],n[0]); h=[(x+n[0]*l*z+m[0]*math.sin(z**.8*math.pi)*w/2,y+n[1]*l*z+m[1]*math.sin(z**.8*math.pi)*w/2) for z in np.linspace(0,1,8)]
+        d.polygon(h+[(x+n[0]*l,y+n[1]*l),(x,y)],fill=q(v*.78)); d.line([(x,y),(x+n[0]*l*.9,y+n[1]*l*.9)],fill=q(v*1.15),width=1)
     return im
 def cedar():
     im=cell(); d=ImageDraw.Draw(im)
@@ -98,7 +81,7 @@ def cedar():
         for i in range(n):
             t=i/n; x+=math.cos(a)*9; y+=math.sin(a)*9; a+=R.normal(0,.03)+(.012 if math.cos(a)>0 else -.012)
             for s in(-1,1):
-                b=a+s*R.uniform(.45,.8); l=w*(1-t*.6)*R.uniform(.7,1.2); d.line([(x,y),(x+math.cos(b)*l,y+math.sin(b)*l)],fill=col('ffffff',R.uniform(.4,1)),width=6)
+                b=a+s*R.uniform(.45,.8); l=w*(1-t*.6)*R.uniform(.7,1.2); d.line([(x,y),(x+math.cos(b)*l,y+math.sin(b)*l)],fill=col('ffffff',(.28+.72*k/38)*R.uniform(.65,1.1)),width=5)
     for k in range(38):
         t=k/38; x=512+R.normal(0,16); y=990-t*860; s=1 if k%2 else -1; d.line([(512,1000),(512,150)],fill=col('6b4f38'),width=8); fr(x,y,-1.57+s*R.uniform(.75,1.25),(1-t*.55)*R.uniform(360,480),62)
     fr(512,260,-1.57,200,60); return im
@@ -158,13 +141,19 @@ def suge():
             for i in range(60):
                 p=pts[-1-R.integers(0,5)]; c=a+R.normal(0,.4); d.line([p,(p[0]+math.cos(c)*46,p[1]+math.sin(c)*46)],fill=col('efe6cf',R.uniform(.75,1)),width=2)
     return im
-A=np.zeros((1024,2048,4))
-for k,f in enumerate([broad,cedar,fern,grass,blossom,flowers,pine,suge]):
-    a=np.asarray(f().resize((512,512),Image.LANCZOS))/255.; 
+Z=1024
+def one(k):
+    global R
+    f=[broad,cedar,fern,grass,blossom,flowers,pine,suge][k]; R=np.random.default_rng(100+k)
+    a=np.asarray(f().resize((Z,Z),Image.LANCZOS))/255.; 
     # 透明部の色を葉の色で埋める(縁の黒ずみ防止)
     rgb,al=a[...,:3],a[...,3:]; s=rgb*al; w=al.copy(); fill=np.zeros_like(rgb); 
     for sg in(1,3,9,30,120):
         g=gaussian_filter(s,(sg,sg,0)); gw=gaussian_filter(w,(sg,sg,0)); m=(fill.sum(-1,keepdims=True)==0)&(gw>1e-3); fill=np.where(m,g/np.maximum(gw,1e-6),fill)
-    a=np.concatenate([np.where(al>.6,rgb,fill),al],-1); a[:3]=a[-1:]=a[-1:]*0+0; a[:, :3,3]=0; a[:,-3:,3]=0
-    y,x=divmod(k,4); A[y*512:y*512+512,x*512:x*512+512]=a
-Image.fromarray((A*255).astype('uint8')).save(f'{O}/leaves.webp',quality=80,method=6,exact=True)
+    a=np.concatenate([np.where(al>.6,rgb,np.clip(fill*1.25,0,1)),al],-1); a[:3]=a[-1:]=a[-1:]*0+0; a[:, :3,3]=0; a[:,-3:,3]=0
+    return a
+from multiprocessing import get_context
+A=np.zeros((Z*2,Z*4,4))
+with get_context('fork').Pool(4) as pool:
+    for k,a in enumerate(pool.imap(one,range(8),1)): y,x=divmod(k,4); A[y*Z:y*Z+Z,x*Z:x*Z+Z]=a
+im=Image.fromarray((A*255).astype('uint8')); im.save(f'{O}/leaves.webp',quality=66,method=6,exact=True); Image.merge('RGBA',[b.resize((2048,1024),Image.LANCZOS) for b in im.split()]).save(f'{O}/leaves_l.webp',quality=50,method=6,exact=True)

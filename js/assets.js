@@ -2,6 +2,7 @@
 import * as THREE from 'three';
 export const TEX = {}, MDL = {}, SND = {};
 const tex = ['bark','stone','rock','litter','path','moss','grass','forest','noise','water','leaves'];
+const PH = ['bark','stone','rock','litter','path','moss','grass']; // 実写素材。法線マップ付き
 const mdl = ['monkey','bear','crow','yamabushi','pilgrim','hiker','torch'];
 const snd = ['bgm_dawn','bgm_run','bgm_deep','bgm_storm','amb_bird','amb_cicada','amb_fall','amb_night','amb_rain','amb_river','amb_wave','amb_wind','bell','car','caw','gong','grab','hit','horagai','horn','item','jump','land','mikan','roar','slip','splash','thunder'];
 export const AC = new (window.AudioContext || window.webkitAudioContext)();
@@ -16,9 +17,9 @@ function parse(b) {
 }
 const get = async u => { for (let i = 0; ; i++) try { const r = await fetch(u); if (!r.ok) throw Error(u + ' ' + r.status); return await r.arrayBuffer(); } catch (e) { if (i > 1) throw e; await new Promise(r => setTimeout(r, 600)); } };
 export async function loadAll(renderer, low, progress) {
-  let done = 0; const all = tex.length + mdl.length + snd.length, tick = () => progress(++done / all), L = new THREE.TextureLoader();
+  let done = 0; const files = [...tex.map(n => [n, low && (PH.includes(n) || n === 'leaves') ? n + '_l' : n]), ...(low ? [] : PH.map(n => [n + '_n', n + '_n']))], all = files.length + mdl.length + snd.length, tick = () => progress(++done / all), L = new THREE.TextureLoader();
   await Promise.all([
-    ...tex.map(async n => { const t = await L.loadAsync(`assets/tex/${n}.webp`); if (n !== 'leaves') t.wrapS = t.wrapT = THREE.RepeatWrapping; if (!['noise', 'water', 'forest'].includes(n)) t.colorSpace = THREE.SRGBColorSpace; t.anisotropy = low ? 2 : 8; TEX[n] = t; renderer.initTexture(t); tick(); }),
+    ...files.map(async ([n, f]) => { const t = await L.loadAsync(`assets/tex/${f}.webp`); if (n !== 'leaves') t.wrapS = t.wrapT = THREE.RepeatWrapping; if (!['noise', 'water', 'forest'].includes(n) && !n.endsWith('_n')) t.colorSpace = THREE.SRGBColorSpace; t.anisotropy = low ? 2 : 8; TEX[n] = t; renderer.initTexture(t); tick(); }),
     ...mdl.map(async n => { MDL[n] = parse(await get(`assets/mdl/${n}${low ? '_l' : ''}.bin`)); tick(); }),
     ...snd.map(async n => { const b = await get(`assets/snd/${n}.mp3`); SND[n] = await new Promise((ok, ng) => { const p = AC.decodeAudioData(b, ok, ng); p?.catch?.(ng); }); tick(); }),
   ]);
