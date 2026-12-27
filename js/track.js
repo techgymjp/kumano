@@ -6,7 +6,7 @@ export const ss = (a, b, x) => { x = clamp((x - a) / (b - a), 0, 1); return x * 
 const h2 = (x, y) => { let n = Math.imul(x, 374761393) + Math.imul(y, 668265263) | 0; n = Math.imul(n ^ n >>> 13, 1274126177); return ((n ^ n >>> 16) >>> 0) / 4294967296; };
 export const vnoise = (x, y) => { const i = Math.floor(x), j = Math.floor(y); let f = x - i, g = y - j; f = f * f * (3 - 2 * f); g = g * g * (3 - 2 * g); return lerp(lerp(h2(i, j), h2(i + 1, j), f), lerp(h2(i, j + 1), h2(i + 1, j + 1), f), g) * 2 - 1; };
 export const LANE = 1.55, PW = 2.9;
-export const speedAt = (s, lap) => Math.min(17, 9.2 + 4.3 * s / (LEN * STAGES.length) + lap * 1.3);
+export const speedAt = (s, lap) => Math.min(24, 13.5 + 6 * s / (LEN * STAGES.length) + lap * 1.6);
 
 export class Track {
   constructor(lap, start = 0) {
@@ -48,21 +48,21 @@ export class Track {
     const R = rng(1000 + this.lap * 77), lap = this.lap, F = this.feats, I = this.items;
     const add = (t, s, len, o = {}) => { const f = { t, s, len, ...o }; F.push(f); return f; };
     const mk = (s, l, h = .7) => I.push({ t: 'mikan', s, u: l * LANE, h });
-    const row = (s, l, n = 5, arc = 0) => { for (let i = 0; i < n; i++) mk(s + i * 1.7, l, .7 + arc * Math.sin(i / (n - 1) * Math.PI)); };
-    const lane = () => Math.floor(R() * 3) - 1;
+    const row = (s, l, n = 5, arc = 0) => { for (let i = 0; i < n; i++) mk(s + i * 1.7 * gp, l, .7 + arc * Math.sin(i / (n - 1) * Math.PI)); };
+    let gp = 1; const lane = () => Math.floor(R() * 3) - 1;
     STAGES.forEach((st, si) => {
       const v0 = speedAt(si * LEN, lap), bag = []; let k = 0, last = '';
       const refill = () => { for (const [t, n] of Object.entries(st.haz)) for (let i = 0; i < n; i++) bag.push(t); for (let i = bag.length - 1; i > 0; i--) { const j = Math.floor(R() * (i + 1)); [bag[i], bag[j]] = [bag[j], bag[i]]; } };
       let s = si * LEN + (si === 0 ? 48 : 30); const end = (si + 1) * LEN - (si === STAGES.length - 1 ? 45 : 26);
       while (s < end) {
-        if (!bag.length) refill(); let j = bag.findIndex(t => t !== last); if (j < 0) j = 0; const t = bag.splice(j, 1)[0]; last = t; const v = v0; k++;
+        if (!bag.length) refill(); let j = bag.findIndex(t => t !== last); if (j < 0) j = 0; const t = bag.splice(j, 1)[0]; last = t; const v = v0; k++; gp = v / 11;
         const rest = v * lerp(1.75, 1.05, clamp(si / 13 + lap * .35, 0, 1));
-        if (t === 'rock') { const l = lane(), l2 = R() < .3 + si * .04 ? (l === 1 ? -1 : l + 1) : null; add('rock', s, .1, { u: l * LANE, r: R() }); if (l2 !== null) add('rock', s + (R() - .5), .1, { u: l2 * LANE, r: R() }); const free = [-1, 0, 1].filter(q => q !== l && q !== l2); row(s - 4, free[Math.floor(R() * free.length)]); s += rest; }
-        else if (t === 'log') { add('log', s, .1, { r: R() }); row(s - 3.4, lane(), 5, 1.3); s += rest; }
+        if (t === 'rock') { const l = lane(), l2 = R() < .3 + si * .04 ? (l === 1 ? -1 : l + 1) : null; add('rock', s, .1, { u: l * LANE, r: R() }); if (l2 !== null) add('rock', s + (R() - .5), .1, { u: l2 * LANE, r: R() }); const free = [-1, 0, 1].filter(q => q !== l && q !== l2); row(s - 4 * gp, free[Math.floor(R() * free.length)]); s += rest; }
+        else if (t === 'log') { add('log', s, .1, { r: R() }); row(s - 3.4 * gp, lane(), 5, 1.3); s += rest; }
         else if (t === 'gap') { const L = v * lerp(.32, .42, R()); if (s + L + 14 > end) break; add('gap', s, L, { gap: 1, flat: 1 }); row(s - 1, lane(), 5, 1.5); s += L + rest; }
-        else if (t === 'gapB') { const n = si > 3 && R() < .5 + lap * .3 ? 2 : 1, a = v * .4, d = v * .75, L = a + d * (n - 1) + v * .68; if (s + L + 20 > end) break; const f = add('gapB', s, L, { gap: 1, flat: 1 }); for (let i = 0; i < n; i++) add('branch', s + a + d * i, .1, { over: f }); const l = lane(); for (let i = 0; i < 6; i++) mk(s + a + d * (n - 1) + 2 + i * 1.7, l, 2.6 + 1.2 * Math.sin(i / 5 * Math.PI)); s += L + rest * 1.15; }
-        else if (t === 'branch') { add('branch', s, .1); const l = lane(); for (let i = 0; i < 9; i++) mk(s + 2 + i * 1.6, l, 2.7 + 1.5 * Math.sin(i / 8 * Math.PI) - i * .1); if (R() < .6) add('rock', s + v * .8, .1, { u: lane() * LANE, r: R() }); s += v * 1.2 + rest * .7; }
-        else if (t === 'wet') { const L = 8 + R() * 6; if (s + L + 10 > end) break; add('wet', s, L); row(s + 1, lane(), 5); s += L; if (R() < .55) { add('rock', s + v * .55, .1, { u: lane() * LANE, r: R() }); s += v * .55; } s += rest; }
+        else if (t === 'gapB') { const n = si > 3 && R() < .5 + lap * .3 ? 2 : 1, a = v * .4, d = v * .75, L = a + d * (n - 1) + v * .68; if (s + L + 20 > end) break; const f = add('gapB', s, L, { gap: 1, flat: 1 }); for (let i = 0; i < n; i++) add('branch', s + a + d * i, .1, { over: f }); const l = lane(); for (let i = 0; i < 6; i++) mk(s + a + d * (n - 1) + 2 + i * 1.7 * gp, l, 2.6 + 1.2 * Math.sin(i / 5 * Math.PI)); s += L + rest * 1.15; }
+        else if (t === 'branch') { add('branch', s, .1); const l = lane(); for (let i = 0; i < 9; i++) mk(s + 2 + i * 1.6 * gp, l, 2.7 + 1.5 * Math.sin(i / 8 * Math.PI) - i * .1); if (R() < .6) add('rock', s + v * .8, .1, { u: lane() * LANE, r: R() }); s += v * 1.2 + rest * .7; }
+        else if (t === 'wet') { const L = 10 + R() * 8; if (s + L + 10 > end) break; add('wet', s, L); row(s + 1, lane(), 5); s += L; if (R() < .55) { add('rock', s + v * .55, .1, { u: lane() * LANE, r: R() }); s += v * .55; } s += rest; }
         else if (t === 'road') { if (s + 30 > end) break; s += 7; add('road', s, 7.4, { flat: 1, cars: [], seed: R() }); s += 7.4 + 6 + rest * .8; }
         else if (t === 'bear') { s += v * .5; const l = lane(), kind = R() < .35 ? 'stand' : R() < .6 ? 'walk' : 'charge'; add('bear', s, .1, { u: l * LANE, kind, z: s }); if (si > 5 && R() < .4) add('bear', s + 1.2, .1, { u: (l === 1 ? 0 : l + 1) * LANE, kind: 'walk', z: s + 1.2, cub: 1 }); const free = [-1, 1].filter(q => q !== l); row(s - 6, free[0]); s += rest * 1.3; }
         else if (t === 'crow') { I.push({ t: 'crow', s, u: lane() * LANE, h: 1.1 }); s += rest * .5; }
