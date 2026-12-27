@@ -1,0 +1,151 @@
+Kumano Kodo'da
+koşan maymun
+Başla
+Yükleniyor
+Nasıl oynanır
+Geri
+Maymun kendiliğinden koşar. Kaç, zıpla ve dallarda sallanarak Nachi Şelalesi'ne ulaş.
+Sola veya sağa kaydır
+Dokun veya yukarı kaydır
+Basılı tut
+Boşluk
+Kaç
+Zıpla. Dalı bırak
+Dur
+Duraklat
+Sesi kapat
+Sesi aç
+Dallar
+Beyaz kâğıt şeritli dala doğru zıplarsan ona asılırsın. Öne sallanırken tekrar zıpla, çok daha uzağa uçarsın.
+Islak kaya
+Koyu ve parlak kaya kaygandır. Duramazsın, yana geçmek de zordur. Zıplayıp üstüne inersen düşersin.
+Arabalar
+Yollardan arabalar geçer. Yoldan önce dur ya da aradan geç. Araba çarparsa koşu biter.
+Ayılar
+Ayıya dokunmak ölümcüldür, erkenden yana çekil. Ayı çanın varsa ayıyı bir kez kaçırır.
+Kayalar, kütükler, boşluklar
+Her çarpma veya düşme bir kalp götürür. Üç kalp de biterse koşu biter.
+Toplananlar
+20 mandalina veya bir mehari suşi bir kalp geri verir. Üç ayaklı karga Yatagarasu'ya dokun, seni bir süre havada taşır.
+16 bölüm var. Nachi Şelalesi'ne varınca sonraki mevsimde yeni tur başlar. Yerler oyun için birleştirildi, sırası gerçek yoldan farklıdır.
+Devam et
+Ana ekran
+Arabalara dikkat
+Ayı
+Büyük atlayış!
+Kaydın
+Kalp yenilendi
+Mehari suşi
+Ayı çanı
+Yatagarasu
+Ayı kaçtı
+Gücün tükendi
+Araba çarptı
+Ayı yakaladı
+Hac tamamlandı
+Nachi Şelalesi'ne ulaştın. Tamamlanan tur: {n}
+Yeni kişisel rekor
+Kişisel rekor: {n} m
+Varılan yer
+Mandalina
+Görülen yerler
+Buradan devam et
+{n}. tura geç
+Paylaş
+Baştan koş
+Maymun olup Kumano Kodo'da {n} m koştum! Vardığım yer: {s}
+Oyun yüklenemedi
+Yeniden yükle
+Maymun olup Kumano Kodo'da {n} m koştum ve Nachi Şelalesi'ne ulaştım!
+İlkbahar
+Yaz
+Sonbahar
+Kış
+Şafak
+Sabah
+Öğle
+Akşam
+Gece
+Açık
+Bulut denizi
+Yapraklardan süzülen ışık
+Pus
+Gün batımı
+Gök gürültülü fırtına
+Kar
+Nehir sisi
+Hafif bulutlu
+Yağmur
+Dolunay
+Sabah sisi
+Nakahechi
+Kohechi
+Omine Okugake
+Nehir yolu
+Iseji
+Shingu
+Takijiri-oji
+Takahara Köyü
+Yosun Yolu
+Hatenashi Köyü
+Omine Sırtı
+Shugendo Eğitim Alanı
+Kumano Hongu Taisha
+Oyunohara
+Kumano Nehri
+Maruyama Pirinç Terasları
+Magose Geçidi
+Tengura Dağı
+Shichiri Mihama Plajı
+Kamikura Tapınağı
+Daimonzaka
+Nachi Şelalesi
+Kumano'nun kutsal toprakları burada başlar.
+Taş duvarlar, eski evler ve aşağıda bulut denizi.
+Kadim yosunlarla kaplı yeşil bir vadi.
+Uçsuz bucaksız dağların üstünde bir gökyüzü köyü.
+Bulutların üstünde, sonbaharla tutuşan bir sırt.
+Dağ dervişleri burada şelalenin altında dua eder.
+Karlı yolun sonunda büyük bir tapınak.
+Yeşil pirinç tarlalarında yaklaşık 34 m'lik bir torii.
+Nehrin kendisi Dünya Mirası bir hac yoludur.
+Altın rengi pirinçle dolu 1.300'den fazla teras.
+Yağmurlu servi ormanında Edo döneminden taş yol.
+Dev bir kayanın tepesinden Owase ve deniz.
+Kumano Denizi boyunca yaklaşık 22 km'lik plaj.
+Beyazlı erkekler dev kayanın altında meşalelerle koşar.
+Asırlık sedirler arasında yosunlu basamaklar.
+Kırmızı pagodanın ardında 133 m'lik kutsal şelale.
+Takijiri-oji Tapınağı
+Torii kapısı
+Jizo heykeli
+Geleneksel çiftlik evi
+Gyuba Doji heykeli
+Yosunlu şelale
+Taş fener
+Dünya Mirası anıtı
+Kannon heykelleri
+Nabiki taşı
+Shaka Dağı Buda heykeli
+Şelaledeki yamabushiler
+Goma ateş ayini
+Yamabushi dağ dervişleri
+Kumano Hongu Taisha ana yapıları
+Oyunohara'nın büyük toriisi
+Geleneksel yelkenli
+Korkuluklar
+Tarla kulübesi
+Yolcu
+Aslan Kayası
+Hana-no-Iwaya Tapınağı
+Oto Şenliği meşalecileri
+Gotobiki Kayası
+Karı koca sedirler
+Heian giysili hacılar
+Kumano Nachi Taisha
+Seiganto-ji'nin üç katlı pagodası
+Reklam izle, burada canlan
+Sonucu gör
+Canlanma: {n}
+Reklam ayarları
+Gizlilik politikası

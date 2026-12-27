@@ -1,0 +1,151 @@
+La corsa della scimmia
+sul Kumano Kodo
+Inizia
+Caricamento
+Come si gioca
+Indietro
+La scimmia corre da sola. Schiva, salta e dondolati sui rami fino alla cascata di Nachi.
+Scorri a sinistra o a destra
+Tocca o scorri in su
+Tieni premuto
+Spazio
+Schivare
+Saltare. Lasciare il ramo
+Fermarsi
+Pausa
+Disattiva audio
+Attiva audio
+Rami
+Salta verso un ramo con strisce di carta bianca per appenderti. Salta di nuovo quando dondoli in avanti e volerai molto più lontano.
+Roccia bagnata
+La roccia scura e lucida è scivolosa. Non puoi frenare ed è difficile spostarsi. Se ci atterri dopo un salto, cadi.
+Auto
+Le auto attraversano le strade. Fermati prima o passa tra una e l'altra. Se ti investono, la corsa finisce.
+Orsi
+Toccare un orso è mortale, quindi spostati in tempo. Se hai un campanello, mette in fuga un orso una volta.
+Rocce, tronchi, vuoti
+Ogni urto o caduta costa un cuore. Persi tutti e tre, la corsa finisce.
+Oggetti
+20 mandarini o un sushi mehari ridanno un cuore. Tocca Yatagarasu, il corvo a tre zampe, e ti porterà in volo per un po'.
+Ci sono 16 tratti. Alla cascata di Nachi comincia un nuovo giro nella stagione successiva. I luoghi sono stati uniti per il gioco e il loro ordine è diverso dal percorso reale.
+Riprendi
+Schermata iniziale
+Attenzione alle auto
+Orso
+Gran balzo!
+Scivolata
+Cuore recuperato
+Sushi mehari
+Campanello per orsi
+Yatagarasu
+L'orso è scappato
+Senza forze
+Investito da un'auto
+Preso da un orso
+Pellegrinaggio compiuto
+Hai raggiunto la cascata di Nachi. Giri completati: {n}
+Nuovo record personale
+Record personale: {n} m
+Arrivo
+Mandarini
+Luoghi visti
+Continua da qui
+Vai al giro {n}
+Condividi
+Corri dall'inizio
+Ho corso {n} m sul Kumano Kodo nei panni di una scimmia. Arrivo: {s}!
+Impossibile caricare il gioco
+Ricarica
+Ho corso {n} m sul Kumano Kodo nei panni di una scimmia e ho raggiunto la cascata di Nachi!
+Primavera
+Estate
+Autunno
+Inverno
+Alba
+Mattina
+Mezzogiorno
+Sera
+Notte
+Sereno
+Mare di nubi
+Sole tra gli alberi
+Foschia
+Cielo al tramonto
+Temporale
+Neve
+Nebbia sul fiume
+Nubi leggere
+Pioggia
+Luna piena
+Foschia mattutina
+Nakahechi
+Kohechi
+Omine Okugake
+Via del fiume
+Iseji
+Shingu
+Takijiri-oji
+Villaggio di Takahara
+Sentiero del muschio
+Villaggio di Hatenashi
+Cresta di Omine
+Luogo di ascesi Shugendo
+Kumano Hongu Taisha
+Oyunohara
+Fiume Kumano
+Risaie di Maruyama
+Passo di Magose
+Monte Tengura
+Spiaggia Shichiri Mihama
+Santuario Kamikura
+Daimonzaka
+Cascata di Nachi
+Qui comincia la terra sacra di Kumano.
+Muri di pietra, vecchie case e un mare di nubi.
+Una valle verde avvolta da muschio antico.
+Un villaggio nel cielo sopra monti senza fine.
+Una cresta sopra le nubi, accesa dall'autunno.
+Qui gli asceti di montagna pregano sotto la cascata.
+Un grande santuario in fondo a un viale innevato.
+Un torii alto circa 34 m si erge tra risaie verdi.
+Il fiume stesso è una via di pellegrinaggio Patrimonio dell'umanità.
+Oltre 1.300 terrazze di riso dorato.
+Lastricato del periodo Edo in una piovosa foresta di cipressi.
+Owase e il mare visti dalla cima di una roccia gigante.
+Una spiaggia di circa 22 km lungo il mare di Kumano.
+Uomini in bianco corrono con le torce sotto una roccia gigante.
+Gradini coperti di muschio tra cedri secolari.
+Oltre la pagoda rossa, una cascata sacra alta 133 m.
+Santuario Takijiri-oji
+Torii
+Statua di Jizo
+Casa rurale tradizionale
+Statua di Gyuba Doji
+Cascata nel muschio
+Lanterna di pietra
+Monumento del Patrimonio mondiale
+Statue di Kannon
+Pietra di Nabiki
+Buddha del monte Shaka
+Yamabushi alla cascata
+Rito del fuoco goma
+Asceti yamabushi
+Padiglioni di Kumano Hongu Taisha
+Grande torii di Oyunohara
+Barca a vela tradizionale
+Spaventapasseri
+Capanna della risaia
+Viandante
+Roccia del Leone
+Santuario Hana-no-Iwaya
+Portatori di torce della festa Oto
+Roccia Gotobiki
+Cedri marito e moglie
+Pellegrini in abiti Heian
+Kumano Nachi Taisha
+Pagoda a tre piani del Seiganto-ji
+Guarda un annuncio e rivivi qui
+Vedi il risultato
+Volte rianimato: {n}
+Impostazioni annunci
+Informativa sulla privacy

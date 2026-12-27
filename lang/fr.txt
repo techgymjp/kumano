@@ -1,0 +1,151 @@
+Le singe coureur
+du Kumano Kodo
+Commencer
+Chargement
+Comment jouer
+Retour
+Le singe court tout seul. Esquive, saute et balance-toi aux branches jusqu'à la cascade de Nachi.
+Glisser à gauche ou à droite
+Toucher ou glisser vers le haut
+Rester appuyé
+Espace
+Esquiver
+Sauter. Lâcher la branche
+S'arrêter
+Pause
+Couper le son
+Activer le son
+Branches
+Saute vers une branche ornée de papiers blancs pour t'y suspendre. Saute encore quand tu te balances vers l'avant et tu voleras bien plus loin.
+Roche mouillée
+La roche sombre et brillante glisse. Impossible de freiner, et difficile de changer de voie. Si tu y retombes après un saut, tu culbutes.
+Voitures
+Des voitures traversent sur les routes. Arrête-toi avant ou passe entre deux. Si tu es percuté, la course est finie.
+Ours
+Toucher un ours est mortel, alors écarte-toi tôt. Une cloche à ours en fait fuir un, une seule fois.
+Rochers, troncs, trous
+Chaque choc ou chute coûte un cœur. Si tu perds les trois, la course est finie.
+Objets
+20 mandarines ou un sushi mehari rendent un cœur. Touche Yatagarasu, le corbeau à trois pattes, et il te portera un moment dans les airs.
+Il y a 16 sections. À la cascade de Nachi, un nouveau tour commence à la saison suivante. Les lieux ont été reliés pour le jeu et leur ordre diffère du vrai chemin.
+Reprendre
+Écran-titre
+Attention aux voitures
+Ours
+Grand bond !
+Glissade
+Cœur récupéré
+Sushi mehari
+Cloche à ours
+Yatagarasu
+L'ours s'est enfui
+À bout de forces
+Percuté par une voiture
+Attrapé par un ours
+Pèlerinage accompli
+Tu as atteint la cascade de Nachi. Tours terminés : {n}
+Nouveau record personnel
+Record personnel : {n} m
+Atteint
+Mandarines
+Sites vus
+Continuer d'ici
+Aller au tour {n}
+Partager
+Courir depuis le début
+J'ai couru {n} m sur le Kumano Kodo dans la peau d'un singe. Arrivée : {s} !
+Impossible de charger le jeu
+Recharger
+J'ai couru {n} m sur le Kumano Kodo dans la peau d'un singe et j'ai atteint la cascade de Nachi !
+Printemps
+Été
+Automne
+Hiver
+Aube
+Matin
+Midi
+Soir
+Nuit
+Dégagé
+Mer de nuages
+Soleil sous les arbres
+Brume
+Ciel de couchant
+Orage
+Neige
+Brume du fleuve
+Nuages légers
+Pluie
+Pleine lune
+Brume du matin
+Nakahechi
+Kohechi
+Omine Okugake
+Voie du fleuve
+Iseji
+Shingu
+Takijiri-oji
+Village de Takahara
+Sentier de mousse
+Village de Hatenashi
+Crête d'Omine
+Lieu d'ascèse Shugendo
+Kumano Hongu Taisha
+Oyunohara
+Fleuve Kumano
+Rizières de Maruyama
+Col de Magose
+Mont Tengura
+Plage Shichiri Mihama
+Sanctuaire Kamikura
+Daimonzaka
+Cascade de Nachi
+Ici commence la terre sacrée de Kumano.
+Murs de pierre, vieilles maisons et mer de nuages.
+Une vallée verte enveloppée de mousse ancienne.
+Un village dans le ciel, face aux montagnes sans fin.
+Une crête au-dessus des nuages, embrasée par l'automne.
+Ici, les ascètes de la montagne prient sous la cascade.
+Un grand sanctuaire au bout d'une allée enneigée.
+Un torii d'environ 34 m se dresse dans les rizières vertes.
+Le fleuve lui-même est une voie de pèlerinage du patrimoine mondial.
+Plus de 1 300 terrasses de riz doré.
+Dallage de l'époque d'Edo dans une forêt pluvieuse de cyprès.
+Owase et la mer, vues du haut d'un rocher géant.
+Une plage d'environ 22 km le long de la mer de Kumano.
+Des hommes en blanc courent, torche en main, sous un rocher géant.
+Des marches moussues entre des cèdres centenaires.
+Derrière la pagode rouge, une cascade sacrée de 133 m.
+Sanctuaire Takijiri-oji
+Torii
+Statue de Jizo
+Ferme traditionnelle
+Statue de Gyuba Doji
+Cascade moussue
+Lanterne de pierre
+Stèle du patrimoine mondial
+Statues de Kannon
+Pierre de Nabiki
+Bouddha du mont Shaka
+Yamabushi sous la cascade
+Rituel du feu goma
+Ascètes yamabushi
+Pavillons de Kumano Hongu Taisha
+Grand torii d'Oyunohara
+Bateau à voile traditionnel
+Épouvantails
+Cabane de la rizière
+Voyageur
+Rocher du Lion
+Sanctuaire Hana-no-Iwaya
+Porteurs de torches de la fête Oto
+Rocher Gotobiki
+Cèdres époux
+Pèlerins en costume de Heian
+Kumano Nachi Taisha
+Pagode à trois étages du Seiganto-ji
+Regarder une pub et revivre ici
+Voir le résultat
+Résurrections : {n}
+Paramètres des publicités
+Politique de confidentialité

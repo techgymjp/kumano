@@ -1,0 +1,151 @@
+El mono corredor
+del Kumano Kodo
+Empezar
+Cargando
+Cómo jugar
+Volver
+El mono corre solo. Esquiva, salta y colúmpiate en las ramas hasta la cascada de Nachi.
+Desliza a los lados
+Toca o desliza hacia arriba
+Mantén pulsado
+Espacio
+Esquivar
+Saltar. Soltar la rama
+Parar
+Pausa
+Silenciar
+Activar sonido
+Ramas
+Salta hacia una rama con tiras de papel blanco para colgarte. Vuelve a saltar cuando te balancees hacia delante y volarás mucho más lejos.
+Roca mojada
+La roca oscura y brillante resbala. No podrás frenar y te costará cambiar de carril. Si caes sobre ella tras un salto, te tropiezas.
+Coches
+Los coches cruzan las carreteras. Para antes de cruzar o pasa por un hueco. Si te atropellan, se acaba la carrera.
+Osos
+Tocar un oso es mortal, así que apártate pronto. Si llevas un cascabel, ahuyenta a un oso una vez.
+Rocas, troncos y huecos
+Cada choque o caída cuesta un corazón. Si pierdes los tres, se acaba la carrera.
+Objetos
+20 mandarinas o un sushi mehari devuelven un corazón. Toca a Yatagarasu, el cuervo de tres patas, y te llevará un rato por el aire.
+Hay 16 tramos. Al llegar a la cascada de Nachi empieza otra vuelta en la estación siguiente. Los lugares se han unido para el juego y su orden no es el de la ruta real.
+Continuar
+Pantalla de título
+Cuidado con los coches
+Oso
+¡Gran salto!
+Resbalón
+Corazón recuperado
+Sushi mehari
+Cascabel para osos
+Yatagarasu
+El oso ha huido
+Sin fuerzas
+Atropellado por un coche
+Atrapado por un oso
+Peregrinación cumplida
+Has llegado a la cascada de Nachi. Vueltas completadas: {n}
+Nuevo récord personal
+Récord personal: {n} m
+Llegaste a
+Mandarinas
+Paisajes vistos
+Seguir desde aquí
+Ir a la vuelta {n}
+Compartir
+Correr desde el inicio
+¡He corrido {n} m por el Kumano Kodo siendo un mono y he llegado hasta {s}!
+No se pudo cargar el juego
+Recargar
+¡He corrido {n} m por el Kumano Kodo siendo un mono y he llegado a la cascada de Nachi!
+Primavera
+Verano
+Otoño
+Invierno
+Amanecer
+Mañana
+Mediodía
+Tarde
+Noche
+Despejado
+Mar de nubes
+Sol entre los árboles
+Bruma
+Cielo de ocaso
+Tormenta
+Nieve
+Niebla en el río
+Nubes ligeras
+Lluvia
+Luna llena
+Niebla matinal
+Nakahechi
+Kohechi
+Omine Okugake
+Ruta fluvial
+Iseji
+Shingu
+Takijiri-oji
+Aldea de Takahara
+Senda del musgo
+Aldea de Hatenashi
+Cresta de Omine
+Lugar de prácticas Shugendo
+Kumano Hongu Taisha
+Oyunohara
+Río Kumano
+Arrozales de Maruyama
+Paso de Magose
+Monte Tengura
+Playa Shichiri Mihama
+Santuario Kamikura
+Daimonzaka
+Cascada de Nachi
+Aquí comienza la tierra sagrada de Kumano.
+Muros de piedra, casas antiguas y un mar de nubes.
+Un valle verde cubierto de musgo antiguo.
+Una aldea en el cielo sobre montañas infinitas.
+Una cresta sobre las nubes, encendida por el otoño.
+Aquí los ascetas de la montaña rezan bajo la cascada.
+Un gran santuario al final de un camino nevado.
+Un torii de unos 34 m se alza entre arrozales verdes.
+El propio río es una ruta de peregrinación Patrimonio Mundial.
+Más de 1300 terrazas de arroz dorado.
+Empedrado del periodo Edo en un lluvioso bosque de cipreses.
+Owase y el mar desde lo alto de una roca gigante.
+Una playa de unos 22 km junto al mar de Kumano.
+Hombres de blanco corren con antorchas bajo una roca gigante.
+Escalones con musgo entre cedros centenarios.
+Tras la pagoda roja, una cascada sagrada de 133 m.
+Santuario Takijiri-oji
+Puerta torii
+Estatua de Jizo
+Casa de campo tradicional
+Estatua de Gyuba Doji
+Cascada con musgo
+Farol de piedra
+Monumento del Patrimonio Mundial
+Estatuas de Kannon
+Piedra de Nabiki
+Buda del monte Shaka
+Yamabushi en la cascada
+Ritual del fuego goma
+Ascetas yamabushi
+Pabellones de Kumano Hongu Taisha
+Gran torii de Oyunohara
+Barco de vela tradicional
+Espantapájaros
+Cabaña del arrozal
+Viajero
+Roca del León
+Santuario Hana-no-Iwaya
+Portadores de antorchas del festival Oto
+Roca Gotobiki
+Cedros esposos
+Peregrinos con ropa de la era Heian
+Kumano Nachi Taisha
+Pagoda de tres pisos de Seiganto-ji
+Ver un anuncio y revivir aquí
+Ver el resultado
+Veces revivido: {n}
+Ajustes de anuncios
+Política de privacidad

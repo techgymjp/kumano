@@ -1,0 +1,151 @@
+Affenlauf
+auf dem Kumano Kodo
+Start
+Wird geladen
+Anleitung
+Zurück
+Der Affe läuft von selbst. Weiche aus, springe und schwinge dich an Ästen bis zum Nachi-Wasserfall.
+Nach links oder rechts wischen
+Tippen oder nach oben wischen
+Gedrückt halten
+Leertaste
+Ausweichen
+Springen. Ast loslassen
+Anhalten
+Pause
+Ton aus
+Ton an
+Äste
+Springe an einen Ast mit weißen Papierstreifen, um dich daran zu hängen. Springe beim Vorschwingen noch einmal, dann fliegst du viel weiter.
+Nasser Fels
+Dunkler, glänzender Fels ist rutschig. Du kannst nicht bremsen und kaum ausweichen. Wer nach einem Sprung darauf landet, stürzt.
+Autos
+Autos kreuzen die Straßen. Halte vorher an oder nutze eine Lücke. Wirst du angefahren, ist der Lauf vorbei.
+Bären
+Einen Bären zu berühren ist tödlich, also weiche früh aus. Eine Bärenglocke vertreibt einmal einen Bären.
+Felsen, Stämme, Klüfte
+Jeder Zusammenstoß oder Sturz kostet ein Herz. Sind alle drei weg, ist der Lauf vorbei.
+Fundstücke
+20 Mandarinen oder ein Mehari-Sushi geben ein Herz zurück. Berühre Yatagarasu, die dreibeinige Krähe, und sie trägt dich eine Weile durch die Luft.
+Es gibt 16 Abschnitte. Am Nachi-Wasserfall beginnt eine neue Runde in der nächsten Jahreszeit. Die Orte wurden für das Spiel verbunden, ihre Reihenfolge entspricht nicht dem echten Weg.
+Weiter
+Zum Titel
+Achtung, Autos
+Bär
+Weiter Sprung!
+Ausgerutscht
+Herz zurück
+Mehari-Sushi
+Bärenglocke
+Yatagarasu
+Der Bär ist geflohen
+Keine Kraft mehr
+Von einem Auto erfasst
+Vom Bären erwischt
+Pilgerreise vollendet
+Du hast den Nachi-Wasserfall erreicht. Runden geschafft: {n}
+Neue Bestleistung
+Bestleistung: {n} m
+Erreicht
+Mandarinen
+Gesehene Orte
+Hier weiterlaufen
+Zu Runde {n}
+Teilen
+Von vorn laufen
+Ich bin als Affe {n} m auf dem Kumano Kodo gelaufen. So weit kam ich: {s}!
+Das Spiel konnte nicht geladen werden
+Neu laden
+Ich bin als Affe {n} m auf dem Kumano Kodo gelaufen und habe den Nachi-Wasserfall erreicht!
+Frühling
+Sommer
+Herbst
+Winter
+Morgenrot
+Morgen
+Mittag
+Abend
+Nacht
+Klar
+Wolkenmeer
+Licht durch Blätter
+Dunst
+Abendrot
+Gewitter
+Schnee
+Flussnebel
+Leicht bewölkt
+Regen
+Vollmond
+Morgennebel
+Nakahechi
+Kohechi
+Omine Okugake
+Flussroute
+Iseji
+Shingu
+Takijiri-oji
+Dorf Takahara
+Moospfad
+Dorf Hatenashi
+Omine-Grat
+Shugendo-Übungsplatz
+Kumano Hongu Taisha
+Oyunohara
+Fluss Kumano
+Reisterrassen Maruyama
+Magose-Pass
+Berg Tengura
+Strand Shichiri Mihama
+Kamikura-Schrein
+Daimonzaka
+Nachi-Wasserfall
+Hier beginnt das heilige Land von Kumano.
+Steinmauern, alte Häuser und unten ein Wolkenmeer.
+Ein grünes Tal, eingehüllt in uraltes Moos.
+Ein Dorf im Himmel über endlosen Bergen.
+Ein Grat über den Wolken, leuchtend im Herbstlaub.
+Hier beten Bergasketen unter dem Wasserfall.
+Ein großer Schrein am Ende eines verschneiten Weges.
+Ein etwa 34 m hohes Torii ragt aus grünen Reisfeldern.
+Der Fluss selbst ist ein Pilgerweg des Welterbes.
+Mehr als 1.300 Terrassen mit goldenem Reis.
+Steinpflaster der Edo-Zeit im regnerischen Zypressenwald.
+Owase und das Meer, gesehen von einem Riesenfelsen.
+Ein etwa 22 km langer Strand am Kumano-Meer.
+Männer in Weiß rennen mit Fackeln unter einem Riesenfelsen.
+Moosige Stufen zwischen jahrhundertealten Zedern.
+Hinter der roten Pagode ein heiliger, 133 m hoher Wasserfall.
+Schrein Takijiri-oji
+Torii
+Jizo-Statue
+Altes Bauernhaus
+Statue des Gyuba Doji
+Moosiger Wasserfall
+Steinlaterne
+Welterbe-Gedenkstein
+Kannon-Statuen
+Nabiki-Stein
+Buddha vom Berg Shaka
+Yamabushi am Wasserfall
+Goma-Feuerritual
+Yamabushi, Bergasketen
+Haupthallen von Kumano Hongu Taisha
+Großes Torii von Oyunohara
+Traditionelles Segelboot
+Vogelscheuchen
+Hütte am Reisfeld
+Wanderer
+Löwenfels
+Schrein Hana-no-Iwaya
+Fackelträger des Oto-Fests
+Gotobiki-Felsen
+Zedernpaar Meoto-sugi
+Pilger in Heian-Tracht
+Kumano Nachi Taisha
+Dreistöckige Pagode des Seiganto-ji
+Werbung ansehen und hier weiterleben
+Ergebnis ansehen
+Wiederbelebt: {n}
+Werbeeinstellungen
+Datenschutzerklärung

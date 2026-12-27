@@ -1,0 +1,151 @@
+O macaco corredor
+do Kumano Kodo
+Começar
+Carregando
+Como jogar
+Voltar
+O macaco corre sozinho. Desvie, pule e balance nos galhos até a cachoeira de Nachi.
+Deslize para os lados
+Toque ou deslize para cima
+Mantenha pressionado
+Espaço
+Desviar
+Pular. Soltar o galho
+Parar
+Pausar
+Desligar o som
+Ligar o som
+Galhos
+Pule em direção a um galho com tiras de papel branco para se pendurar. Pule de novo quando balançar para a frente e você voará muito mais longe.
+Rocha molhada
+A rocha escura e brilhante escorrega. Não dá para frear e é difícil mudar de faixa. Quem cai sobre ela depois de um pulo leva um tombo.
+Carros
+Carros cruzam as estradas. Pare antes da pista ou passe por um espaço livre. Se for atropelado, a corrida acaba.
+Ursos
+Encostar em um urso é fatal, então desvie cedo. Com um sino de urso, você espanta um urso uma vez.
+Pedras, troncos e buracos
+Cada batida ou queda custa um coração. Sem os três, a corrida acaba.
+Itens
+20 tangerinas ou um sushi mehari recuperam um coração. Toque em Yatagarasu, o corvo de três pernas, e ele levará você pelo ar por um tempo.
+São 16 trechos. Ao chegar à cachoeira de Nachi, começa outra volta na estação seguinte. Os lugares foram ligados para o jogo, e a ordem é diferente da rota real.
+Continuar
+Tela inicial
+Cuidado com os carros
+Urso
+Grande salto!
+Escorregou
+Coração recuperado
+Sushi mehari
+Sino de urso
+Yatagarasu
+O urso fugiu
+Sem forças
+Atropelado por um carro
+Pego por um urso
+Peregrinação concluída
+Você chegou à cachoeira de Nachi. Voltas completas: {n}
+Novo recorde pessoal
+Recorde pessoal: {n} m
+Chegou a
+Tangerinas
+Paisagens vistas
+Continuar daqui
+Ir para a volta {n}
+Compartilhar
+Correr desde o início
+Corri {n} m pelo Kumano Kodo como um macaco e cheguei até {s}!
+Não foi possível carregar o jogo
+Recarregar
+Corri {n} m pelo Kumano Kodo como um macaco e cheguei à cachoeira de Nachi!
+Primavera
+Verão
+Outono
+Inverno
+Amanhecer
+Manhã
+Meio-dia
+Fim de tarde
+Noite
+Céu limpo
+Mar de nuvens
+Sol entre as árvores
+Bruma
+Céu de pôr do sol
+Tempestade
+Neve
+Névoa no rio
+Nuvens leves
+Chuva
+Lua cheia
+Névoa da manhã
+Nakahechi
+Kohechi
+Omine Okugake
+Rota do rio
+Iseji
+Shingu
+Takijiri-oji
+Vila de Takahara
+Trilha do musgo
+Vila de Hatenashi
+Crista de Omine
+Local de treino Shugendo
+Kumano Hongu Taisha
+Oyunohara
+Rio Kumano
+Arrozais de Maruyama
+Passo de Magose
+Monte Tengura
+Praia Shichiri Mihama
+Santuário Kamikura
+Daimonzaka
+Cachoeira de Nachi
+Aqui começa a terra sagrada de Kumano.
+Muros de pedra, casas antigas e um mar de nuvens.
+Um vale verde coberto de musgo antigo.
+Uma vila no céu, acima de montanhas sem fim.
+Uma crista acima das nuvens, acesa pelo outono.
+Aqui os ascetas da montanha rezam sob a cachoeira.
+Um grande santuário no fim de um caminho nevado.
+Um torii de cerca de 34 m se ergue entre arrozais verdes.
+O próprio rio é uma rota de peregrinação Patrimônio Mundial.
+Mais de 1.300 terraços de arroz dourado.
+Calçamento do período Edo em uma floresta chuvosa de ciprestes.
+Owase e o mar vistos do alto de uma rocha gigante.
+Uma praia de cerca de 22 km ao longo do mar de Kumano.
+Homens de branco correm com tochas sob uma rocha gigante.
+Degraus com musgo entre cedros centenários.
+Além do pagode vermelho, uma cachoeira sagrada de 133 m.
+Santuário Takijiri-oji
+Portal torii
+Estátua de Jizo
+Casa rural tradicional
+Estátua de Gyuba Doji
+Cachoeira com musgo
+Lanterna de pedra
+Monumento do Patrimônio Mundial
+Estátuas de Kannon
+Pedra de Nabiki
+Buda do monte Shaka
+Yamabushi na cachoeira
+Ritual do fogo goma
+Ascetas yamabushi
+Pavilhões de Kumano Hongu Taisha
+Grande torii de Oyunohara
+Barco a vela tradicional
+Espantalhos
+Cabana do arrozal
+Viajante
+Rocha do Leão
+Santuário Hana-no-Iwaya
+Portadores de tochas do festival Oto
+Rocha Gotobiki
+Cedros Marido e Mulher
+Peregrinos com trajes da era Heian
+Kumano Nachi Taisha
+Pagode de três andares de Seiganto-ji
+Ver um anúncio e reviver aqui
+Ver o resultado
+Vezes que reviveu: {n}
+Configurações de anúncios
+Política de privacidade

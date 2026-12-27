@@ -1,0 +1,151 @@
+Chú khỉ chạy
+trên đường Kumano Kodo
+Bắt đầu
+Đang tải
+Cách chơi
+Quay lại
+Chú khỉ tự chạy. Hãy né, nhảy và đu cành cây để đến thác Nachi.
+Vuốt sang trái hoặc phải
+Chạm hoặc vuốt lên
+Nhấn giữ
+Phím cách
+Né
+Nhảy. Buông cành cây
+Dừng lại
+Tạm dừng
+Tắt âm thanh
+Bật âm thanh
+Cành cây
+Nhảy tới cành cây treo dải giấy trắng để đu lên. Nhảy lần nữa khi đang đung đưa về phía trước, bạn sẽ bay xa hơn nhiều.
+Đá ướt
+Đá đen bóng rất trơn. Bạn không thể dừng và khó đổi làn. Nhảy rồi đáp xuống đó thì sẽ ngã.
+Xe cộ
+Xe chạy ngang qua đường. Hãy dừng trước đường hoặc lách qua khoảng trống. Bị xe đâm là kết thúc.
+Gấu
+Chạm vào gấu là mất mạng, hãy tránh từ sớm. Nếu có chuông gấu, bạn đuổi được gấu một lần.
+Đá, cây đổ, vực
+Mỗi lần va hoặc ngã mất một trái tim. Mất cả ba là kết thúc.
+Vật phẩm
+20 quả quýt hoặc một sushi mehari hồi một trái tim. Chạm vào quạ ba chân Yatagarasu, nó sẽ chở bạn bay một lúc.
+Có 16 chặng. Đến thác Nachi, bạn bước vào vòng mới ở mùa tiếp theo. Các địa điểm được nối lại cho trò chơi nên thứ tự khác với đường thật.
+Tiếp tục
+Về màn hình chính
+Coi chừng xe
+Gấu
+Nhảy xa!
+Trượt chân
+Hồi một trái tim
+Sushi mehari
+Chuông gấu
+Yatagarasu
+Gấu đã bỏ chạy
+Kiệt sức
+Bị xe đâm
+Bị gấu bắt
+Hoàn thành hành hương
+Bạn đã đến thác Nachi. Số vòng hoàn thành: {n}
+Kỷ lục cá nhân mới
+Kỷ lục cá nhân: {n} m
+Đến được
+Quýt
+Cảnh đã ngắm
+Chạy tiếp từ đây
+Sang vòng {n}
+Chia sẻ
+Chạy lại từ đầu
+Tôi hóa thành khỉ, chạy {n} m trên đường Kumano Kodo và đến được {s}!
+Không tải được trò chơi
+Tải lại
+Tôi hóa thành khỉ, chạy {n} m trên đường Kumano Kodo và đến được thác Nachi!
+Mùa xuân
+Mùa hè
+Mùa thu
+Mùa đông
+Bình minh
+Buổi sáng
+Buổi trưa
+Chiều tối
+Ban đêm
+Trời quang
+Biển mây
+Nắng xuyên tán lá
+Sương mờ
+Ráng chiều
+Mưa giông
+Tuyết
+Sương trên sông
+Mây nhẹ
+Mưa
+Trăng tròn
+Sương sớm
+Nakahechi
+Kohechi
+Omine Okugake
+Đường sông
+Iseji
+Shingu
+Takijiri-oji
+Làng Takahara
+Đường rêu
+Làng Hatenashi
+Sống núi Omine
+Nơi tu luyện Shugendo
+Kumano Hongu Taisha
+Oyunohara
+Sông Kumano
+Ruộng bậc thang Maruyama
+Đèo Magose
+Núi Tengura
+Bãi biển Shichiri Mihama
+Đền Kamikura
+Daimonzaka
+Thác Nachi
+Vùng đất thiêng Kumano bắt đầu từ đây.
+Tường đá, nhà cổ và biển mây bên dưới.
+Thung lũng xanh phủ kín rêu cổ xưa.
+Ngôi làng trên trời giữa núi non bất tận.
+Sống núi cao hơn mây, rực cháy sắc thu.
+Nơi các nhà tu khổ hạnh cầu nguyện dưới thác.
+Ngôi đền lớn ở cuối con đường phủ tuyết.
+Cổng torii cao khoảng 34 m giữa ruộng lúa xanh.
+Chính dòng sông là đường hành hương Di sản Thế giới.
+Hơn 1.300 thửa ruộng lúa chín vàng.
+Đường lát đá thời Edo trong rừng bách nhiều mưa.
+Ngắm Owase và biển từ đỉnh tảng đá khổng lồ.
+Bãi biển dài khoảng 22 km dọc biển Kumano.
+Những người đàn ông áo trắng cầm đuốc chạy dưới tảng đá lớn.
+Bậc đá phủ rêu giữa những cây tuyết tùng trăm tuổi.
+Sau ngôi tháp đỏ là thác thiêng cao 133 m.
+Đền Takijiri-oji
+Cổng torii
+Tượng Jizo
+Nhà nông truyền thống
+Tượng Gyuba Doji
+Thác nhỏ phủ rêu
+Đèn đá
+Bia Di sản Thế giới
+Tượng Quan Âm
+Bia đá Nabiki
+Tượng Phật núi Shaka
+Yamabushi bên thác
+Nghi lễ lửa goma
+Các tu sĩ yamabushi
+Chính điện Kumano Hongu Taisha
+Cổng torii lớn Oyunohara
+Thuyền buồm truyền thống
+Bù nhìn
+Chòi canh ruộng
+Lữ khách
+Đá Sư Tử
+Đền Hana-no-Iwaya
+Người rước đuốc lễ hội Oto
+Đá Gotobiki
+Đôi tuyết tùng vợ chồng
+Khách hành hương mặc y phục Heian
+Kumano Nachi Taisha
+Tháp ba tầng chùa Seiganto-ji
+Xem quảng cáo để hồi sinh tại đây
+Xem kết quả
+Số lần hồi sinh: {n}
+Cài đặt quảng cáo
+Chính sách quyền riêng tư

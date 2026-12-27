@@ -1,0 +1,151 @@
+Monyet Pelari
+di Kumano Kodo
+Mulai
+Memuat
+Cara bermain
+Kembali
+Monyet berlari sendiri. Menghindar, melompat, dan berayun di dahan sampai Air Terjun Nachi.
+Geser ke kiri atau kanan
+Ketuk atau geser ke atas
+Tekan dan tahan
+Spasi
+Menghindar
+Melompat. Melepas dahan
+Berhenti
+Jeda
+Matikan suara
+Nyalakan suara
+Dahan
+Lompat ke dahan yang digantungi kertas putih untuk bergelantungan. Lompat lagi saat mengayun ke depan dan kamu terbang jauh lebih jauh.
+Batu basah
+Batu gelap yang mengilap itu licin. Kamu tidak bisa berhenti dan sulit bergeser. Mendarat di atasnya setelah melompat membuatmu jatuh.
+Mobil
+Mobil melintas di jalan raya. Berhenti sebelum jalan atau lewat di sela-selanya. Jika tertabrak, permainan selesai.
+Beruang
+Menyentuh beruang berarti mati, jadi menghindarlah lebih awal. Lonceng beruang bisa mengusir beruang satu kali.
+Batu, kayu tumbang, celah
+Setiap tabrakan atau jatuh mengurangi satu hati. Jika tiga hati habis, permainan selesai.
+Barang
+20 jeruk mikan atau satu sushi mehari memulihkan satu hati. Sentuh Yatagarasu, gagak berkaki tiga, dan ia akan membawamu terbang sebentar.
+Ada 16 bagian. Setelah Air Terjun Nachi, putaran baru dimulai di musim berikutnya. Tempat-tempat disambung untuk permainan ini, jadi urutannya berbeda dari rute asli.
+Lanjutkan
+Ke layar judul
+Awas mobil
+Beruang
+Lompatan jauh!
+Terpeleset
+Hati pulih
+Sushi mehari
+Lonceng beruang
+Yatagarasu
+Beruang kabur
+Kehabisan tenaga
+Tertabrak mobil
+Diserang beruang
+Ziarah selesai
+Kamu tiba di Air Terjun Nachi. Putaran selesai: {n}
+Rekor pribadi baru
+Rekor pribadi: {n} m
+Sampai di
+Mikan
+Pemandangan dilihat
+Lanjut dari sini
+Ke putaran {n}
+Bagikan
+Lari dari awal
+Aku berlari {n} m di Kumano Kodo sebagai monyet dan sampai di {s}!
+Permainan gagal dimuat
+Muat ulang
+Aku berlari {n} m di Kumano Kodo sebagai monyet dan tiba di Air Terjun Nachi!
+Musim semi
+Musim panas
+Musim gugur
+Musim dingin
+Fajar
+Pagi
+Siang
+Senja
+Malam
+Cerah
+Lautan awan
+Cahaya di sela daun
+Kabut tipis
+Langit senja
+Badai petir
+Salju
+Kabut sungai
+Berawan tipis
+Hujan
+Bulan purnama
+Kabut pagi
+Nakahechi
+Kohechi
+Omine Okugake
+Rute sungai
+Iseji
+Shingu
+Takijiri-oji
+Desa Takahara
+Jalur Lumut
+Desa Hatenashi
+Punggung Bukit Omine
+Tempat Latihan Shugendo
+Kumano Hongu Taisha
+Oyunohara
+Sungai Kumano
+Sawah Terasering Maruyama
+Celah Magose
+Gunung Tengura
+Pantai Shichiri Mihama
+Kuil Kamikura
+Daimonzaka
+Air Terjun Nachi
+Tanah suci Kumano dimulai di sini.
+Dinding batu, rumah tua, dan lautan awan di bawah.
+Lembah hijau yang diselimuti lumut tua.
+Desa di langit di atas pegunungan tanpa akhir.
+Punggung bukit di atas awan, menyala oleh warna gugur.
+Para pertapa gunung berdoa di bawah air terjun ini.
+Kuil agung di ujung jalan bersalju.
+Torii setinggi sekitar 34 m berdiri di tengah sawah hijau.
+Sungai ini sendiri adalah rute ziarah Warisan Dunia.
+Lebih dari 1.300 petak padi keemasan.
+Jalan batu zaman Edo di hutan sipres yang sering hujan.
+Kota Owase dan laut dari puncak batu raksasa.
+Pantai sepanjang sekitar 22 km di tepi Laut Kumano.
+Pria berbaju putih berlari membawa obor di bawah batu raksasa.
+Tangga berlumut di antara pohon sugi berusia ratusan tahun.
+Di balik pagoda merah, air terjun suci setinggi 133 m.
+Kuil Takijiri-oji
+Gerbang torii
+Patung Jizo
+Rumah petani tradisional
+Patung Gyuba Doji
+Air terjun berlumut
+Lentera batu
+Monumen Warisan Dunia
+Patung Kannon
+Batu penanda Nabiki
+Buddha Gunung Shaka
+Yamabushi di air terjun
+Ritual api goma
+Pertapa yamabushi
+Bangunan utama Kumano Hongu Taisha
+Torii besar Oyunohara
+Perahu layar tradisional
+Orang-orangan sawah
+Gubuk petani
+Pengelana
+Batu Singa
+Kuil Hana-no-Iwaya
+Pembawa obor Festival Oto
+Batu Gotobiki
+Pohon Sugi Suami Istri
+Peziarah berbusana Heian
+Kumano Nachi Taisha
+Pagoda tiga tingkat Seiganto-ji
+Tonton iklan dan hidup lagi di sini
+Lihat hasil
+Hidup lagi: {n}
+Pengaturan iklan
+Kebijakan privasi

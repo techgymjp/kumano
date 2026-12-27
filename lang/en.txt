@@ -1,0 +1,151 @@
+Monkey Run
+on the Kumano Kodo
+Start
+Loading
+How to play
+Back
+The monkey runs by itself. Dodge, jump and swing from branches all the way to Nachi Falls.
+Swipe left or right
+Tap or swipe up
+Press and hold
+Space
+Dodge
+Jump. Let go of a branch
+Stop
+Pause
+Mute
+Unmute
+Branches
+Jump into a branch hung with white paper strips to swing from it. Jump again as you swing forward and you fly much farther.
+Wet rock
+Dark, shiny rock is slippery. You can't stop and it is hard to change lanes. Land on it from a jump and you fall over.
+Cars
+Cars cross the roads. Stop short of the road or slip through a gap. If you are hit, the run is over.
+Bears
+Touching a bear is fatal, so move aside early. If you carry a bear bell, it scares a bear away once.
+Rocks, logs, gaps
+Each crash or fall costs one heart. Lose all three and the run is over.
+Pick-ups
+20 mikan oranges or one mehari sushi restore a heart. Touch Yatagarasu, the three-legged crow, and it carries you through the air for a while.
+There are 16 sections. Reaching Nachi Falls starts a new lap in the next season. The places are joined together for the game, so the order differs from the real route.
+Resume
+Title screen
+Watch for cars
+Bear
+Great leap
+Slipped
+Heart restored
+Mehari sushi
+Bear bell
+Yatagarasu
+The bear ran away
+Out of strength
+Hit by a car
+Caught by a bear
+Pilgrimage complete
+You reached Nachi Falls. Laps completed: {n}
+New personal best
+Personal best: {n} m
+Reached
+Mikan
+Sights seen
+Continue from here
+Go to lap {n}
+Share
+Run from the start
+I ran {n} m along the Kumano Kodo as a monkey and got as far as {s}!
+Could not load the game
+Reload
+I ran {n} m along the Kumano Kodo as a monkey and reached Nachi Falls!
+Spring
+Summer
+Autumn
+Winter
+Dawn
+Morning
+Midday
+Evening
+Night
+Clear
+Sea of clouds
+Dappled sunlight
+Haze
+Sunset glow
+Thunderstorm
+Snow
+River mist
+Light clouds
+Rain
+Full moon
+Morning mist
+Nakahechi
+Kohechi
+Omine Okugake
+River route
+Iseji
+Shingu
+Takijiri-oji
+Takahara Village
+Moss Path
+Hatenashi Village
+Omine Ridge
+Shugendo Training Ground
+Kumano Hongu Taisha
+Oyunohara
+Kumano River
+Maruyama Rice Terraces
+Magose Pass
+Mt. Tengura
+Shichiri Mihama Beach
+Kamikura Shrine
+Daimonzaka
+Nachi Falls
+The sacred realm of Kumano begins here.
+Stone walls, old houses and a sea of clouds below.
+A green valley wrapped in ancient moss.
+A village in the sky above endless mountains.
+A ridge above the clouds, ablaze with autumn colour.
+Mountain ascetics pray under the waterfall here.
+A grand shrine at the end of a snowy approach.
+A torii gate about 34 m tall rises from green rice fields.
+The river itself is a World Heritage pilgrimage route.
+More than 1,300 terraces of golden rice.
+Edo-period stone paving through a rainy cypress forest.
+Owase and the sea, seen from the top of a giant rock.
+A beach stretching about 22 km along the Kumano Sea.
+Men in white race with torches beneath a giant rock.
+Mossy steps between cedars centuries old.
+Beyond the red pagoda, a sacred waterfall 133 m high.
+Takijiri-oji Shrine
+Torii gate
+Jizo statue
+Traditional farmhouse
+Gyuba Doji statue
+Mossy waterfall
+Stone lantern
+World Heritage monument
+Kannon statues
+Nabiki marker stone
+Buddha of Mt. Shaka
+Yamabushi at the waterfall
+Goma fire ritual
+Yamabushi mountain ascetics
+Main halls of Kumano Hongu Taisha
+Great torii of Oyunohara
+Traditional sailing boat
+Scarecrows
+Rice farmer's hut
+Traveller
+Lion Rock
+Hana-no-Iwaya Shrine
+Torchbearers of the Oto Festival
+Gotobiki Rock
+Husband and Wife Cedars
+Pilgrims in Heian dress
+Kumano Nachi Taisha
+Three-storey pagoda of Seiganto-ji
+Watch an ad to revive here
+See the result
+Revivals: {n}
+Ad settings
+Privacy policy

@@ -1,0 +1,8 @@
+{
+  "appId": "jp.techgym.kumano",
+  "appName": "猿走り",
+  "webDir": "www",
+  "android": {
+    "backgroundColor": "#14201a"
+  }
+}

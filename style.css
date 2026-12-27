@@ -1,3 +1,6 @@
+@font-face{font-family:"Yuji Syuku";src:url(assets/font/yuji.woff2) format("woff2");font-display:swap}
+@font-face{font-family:"Zen Kaku Gothic New";font-weight:500;src:url(assets/font/zen500.woff2) format("woff2");font-display:swap}
+@font-face{font-family:"Zen Kaku Gothic New";font-weight:700;src:url(assets/font/zen700.woff2) format("woff2");font-display:swap}
 :root{--shu:#c8361a;--ink:#17201b;--paper:#f6f2e7;--brush:"Yuji Syuku","Hiragino Mincho ProN","Yu Mincho","Noto Serif CJK JP",serif;--t:max(12px,env(safe-area-inset-top));--b:max(16px,env(safe-area-inset-bottom));--l:max(16px,env(safe-area-inset-left));--r:max(16px,env(safe-area-inset-right))}
 *{box-sizing:border-box;margin:0;padding:0;-webkit-tap-highlight-color:transparent}
 [hidden]{display:none!important}
@@ -5,7 +8,7 @@ html,body{height:100%;overflow:hidden;background:#14201a;color:var(--paper);font
 #c{position:fixed;inset:0;width:100%;height:100%;display:block;transition:opacity 1s}.loading #c{opacity:0}
 #vig{position:fixed;inset:0;pointer-events:none;background:radial-gradient(ellipse at 50% 45%,transparent 55%,rgba(6,12,9,.42));transition:background .2s}
 #vig.hurt{background:radial-gradient(ellipse at 50% 50%,transparent 25%,rgba(170,20,10,.62))}
-button{font:700 17px/1 inherit;font-family:inherit;color:var(--paper);background:rgba(16,24,20,.62);border:0;border-radius:4px;min-height:52px;padding:0 28px;cursor:pointer;transition:background .15s,transform .1s}
+button{font-family:inherit;font-size:17px;font-weight:700;color:var(--paper);background:rgba(16,24,20,.62);border:0;border-radius:4px;min-height:52px;padding:0 28px;cursor:pointer;transition:background .15s,transform .1s}
 button:hover{background:rgba(16,24,20,.85)}button:active{transform:translateY(1px)}button:focus-visible{outline:3px solid #ffd58a;outline-offset:2px}
 button.main{background:var(--shu)}button.main:hover{background:#dd4322}button:disabled{opacity:.75;cursor:default}
 .scr{position:fixed;inset:0;z-index:5}
@@ -36,3 +39,20 @@ h1 span{display:block}h1 span+span{margin-top:1.15em}
 @media(max-width:520px){#how li{grid-template-columns:1fr;gap:0}#msg{font-size:28px}.tr{right:calc(var(--r) + 54px)}#result{background:rgba(9,17,13,.66)}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}
 body:has(#how:not([hidden])) #title{visibility:hidden}
+/* 日本語以外は横書きの題字と端末の書体を使う */
+html:not(.tate){--brush:Georgia,"Noto Serif",serif}
+html:not(.tate) body,html:not(.tate) .num b,html:not(.tate) .big b{font-family:system-ui,"Noto Sans",sans-serif}
+html:not(.tate) #title{flex-direction:column;align-items:flex-start}
+html:not(.tate) h1{writing-mode:horizontal-tb;order:0;font-size:clamp(34px,min(13vh,9.5vw),92px);line-height:1.25;font-weight:700;max-width:94vw}
+html:not(.tate) h1 span+span{margin-top:.1em;font-size:.6em}
+html:lang(zh-Hant){--brush:"Noto Serif TC","PingFang TC","Noto Serif CJK TC",serif}html:lang(zh-Hant) body{font-family:"PingFang TC","Noto Sans TC","Noto Sans CJK TC",sans-serif}
+html:not(.tate) #how li{grid-template-columns:9em 1fr}html:not(.tate) .res dt{width:9em}
+html:not(.tate) .in h2{font-size:32px}html:not(.tate) #card h2{font-size:clamp(30px,5.6vw,50px)}
+button{line-height:1.25;padding-block:8px}#msg,#warn{width:max-content;max-width:88vw;white-space:normal;text-align:center}.tl{max-width:56vw}.st{flex-wrap:wrap;gap:0 10px}#cap{max-width:80vw}
+select{font-family:inherit;font-size:16px;font-weight:700;color:var(--paper);background:rgba(16,24,20,.62);border:0;border-radius:4px;min-height:44px;padding:0 14px;cursor:pointer;touch-action:auto}select option{color:var(--ink);background:var(--paper)}select:focus-visible{outline:3px solid #ffd58a;outline-offset:2px}
+#appInfo{display:flex;flex-wrap:wrap;gap:2px 14px;align-items:center;font-size:13px;text-shadow:0 1px 4px rgba(0,0,0,.8)}#appInfo a,.link{color:var(--paper);text-decoration:underline;background:none;font-size:13px;font-weight:500;min-height:40px;padding:0;display:inline-flex;align-items:center}
+#revive{display:grid;align-items:end;padding:var(--t) var(--r) calc(var(--b) + 12vh) var(--l)}#revive .in{margin:0 auto;width:min(320px,100%)}#rvBar{height:4px;background:rgba(255,255,255,.25)}#rvBar i{display:block;height:100%;background:var(--paper)}
+/* アプリのバナー広告の高さぶんを空ける */
+#title{bottom:var(--ad,0px)}.sheet,#result{bottom:var(--ad,0px)}
+@media(max-width:520px){html:not(.tate) #how li{grid-template-columns:1fr}}
+@media(max-height:480px){html:not(.tate) h1{font-size:min(15vh,8vw)}.menu{gap:7px}#title{padding-block:var(--t) var(--b)}html:not(.tate) .in h2{font-size:24px}}
