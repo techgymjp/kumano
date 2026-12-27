@@ -128,7 +128,7 @@ function stageCheck(dt) {
 }
 // ---------- 画面 ----------
 const SIGHTS = STAGES.reduce((a, s) => a + s.sights.filter(q => q.n).length, 0), show = id => { for (const i of ['title', 'how', 'pause', 'revive', 'result']) $(i).hidden = i !== id; $('hud').hidden = !!id && id !== 'pause' && id !== 'revive'; Ads.setBanner(!!id && id !== 'revive'); };
-function start(s = 0, lap = 0, fresh = true) { audio.unlock(); god = bot = Q.has('bot'); if (Q.has('god')) god = true; else god = false; if (fresh) { run.mikan = 0; run.rev = 0; seen.clear(); } run.hearts = 3; run.suzu = false; run.lap = lap; if (track.lap === lap) { reset(s); for (const i of track.items) if (i.s >= s) i.got = false; while (world.update(p.s, 1)); } else newLap(lap, s); state = 'play'; show(null); hud(); cardT = 0; }
+function start(s = 0, lap = 0, fresh = true) { audio.unlock(); god = bot = Q.has('bot'); if (Q.has('god')) god = true; else god = false; if (fresh) { run.mikan = 0; run.rev = 0; seen.clear(); } run.hearts = 3; run.suzu = false; run.lap = lap; if (track.lap === lap) { reset(s); for (const i of track.items) if (i.s >= s) i.got = false; while (world.update(p.s, 1)); } else newLap(lap, s); state = 'play'; show(null); hud(); cardT = 0; for (const i of ['warn', 'msg', 'cap']) $(i).classList.remove('on'); }
 function finish(goal) {
   if (state !== 'play') return; state = 'result'; const st = STAGES[track.stageAt(p.s)], d = run.total, nb = d > best; if (nb) { best = d; try { localStorage.kumanoBest = d; } catch {} } run.nb = nb; run.goal = goal; result(); show('result'); $('bAgain').focus({ preventScroll: true }); if (goal) audio.scene(st.music, st.amb);
 }
