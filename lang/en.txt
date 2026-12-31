@@ -149,3 +149,4 @@ See the result
 Revivals: {n}
 Ad settings
 Privacy policy
+Android app (Google Play)

@@ -149,3 +149,4 @@
 부활한 횟수: {n}
 광고 설정
 개인정보 처리방침
+Android 앱 (Google Play)

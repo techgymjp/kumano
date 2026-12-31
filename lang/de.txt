@@ -149,3 +149,4 @@ Ergebnis ansehen
 Wiederbelebt: {n}
 Werbeeinstellungen
 Datenschutzerklärung
+Android-App (Google Play)

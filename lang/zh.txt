@@ -149,3 +149,4 @@
 復活次數：{n}
 廣告設定
 隱私權政策
+Android 應用程式（Google Play）

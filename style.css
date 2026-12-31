@@ -50,7 +50,7 @@ html:not(.tate) #how li{grid-template-columns:9em 1fr}html:not(.tate) .res dt{wi
 html:not(.tate) .in h2{font-size:32px}html:not(.tate) #card h2{font-size:clamp(30px,5.6vw,50px)}
 button{line-height:1.25;padding-block:8px}#msg,#warn{width:max-content;max-width:88vw;white-space:normal;text-align:center}.tl{max-width:56vw}.st{flex-wrap:wrap;gap:0 10px}#cap{max-width:80vw}
 select{font-family:inherit;font-size:16px;font-weight:700;color:var(--paper);background:rgba(16,24,20,.62);border:0;border-radius:4px;min-height:44px;padding:0 14px;cursor:pointer;touch-action:auto}select option{color:var(--ink);background:var(--paper)}select:focus-visible{outline:3px solid #ffd58a;outline-offset:2px}
-#appInfo{display:flex;flex-wrap:wrap;gap:2px 14px;align-items:center;font-size:13px;text-shadow:0 1px 4px rgba(0,0,0,.8)}#appInfo a,.link{color:var(--paper);text-decoration:underline;background:none;font-size:13px;font-weight:500;min-height:40px;padding:0;display:inline-flex;align-items:center}
+#appInfo{display:flex;flex-wrap:wrap;gap:2px 14px;align-items:center;font-size:13px;text-shadow:0 1px 4px rgba(0,0,0,.8)}#aPlay:not([hidden]){align-self:flex-start;white-space:nowrap;text-shadow:0 1px 4px rgba(0,0,0,.8)}#appInfo a,#aPlay:not([hidden]),.link{color:var(--paper);text-decoration:underline;background:none;font-size:13px;font-weight:500;min-height:40px;padding:0;display:inline-flex;align-items:center}
 #revive{display:grid;align-items:end;padding:var(--t) var(--r) calc(var(--b) + 12vh) var(--l)}#revive .in{margin:0 auto;width:min(320px,100%)}#rvBar{height:4px;background:rgba(255,255,255,.25)}#rvBar i{display:block;height:100%;background:var(--paper)}
 /* アプリのバナー広告の高さぶんを空ける */
 #title{bottom:var(--ad,0px)}.sheet,#result{bottom:var(--ad,0px)}

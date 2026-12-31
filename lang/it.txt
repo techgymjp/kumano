@@ -149,3 +149,4 @@ Vedi il risultato
 Volte rianimato: {n}
 Impostazioni annunci
 Informativa sulla privacy
+App per Android (Google Play)

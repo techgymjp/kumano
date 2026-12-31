@@ -149,3 +149,4 @@ Ver o resultado
 Vezes que reviveu: {n}
 Configurações de anúncios
 Política de privacidade
+App para Android (Google Play)

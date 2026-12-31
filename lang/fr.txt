@@ -149,3 +149,4 @@ Voir le résultat
 Résurrections : {n}
 Paramètres des publicités
 Politique de confidentialité
+Appli Android (Google Play)

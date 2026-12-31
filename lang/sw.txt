@@ -149,3 +149,4 @@ Ona matokeo
 Umefufuka mara: {n}
 Mipangilio ya matangazo
 Sera ya faragha
+Programu ya Android (Google Play)

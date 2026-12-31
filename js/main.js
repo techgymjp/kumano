@@ -186,3 +186,4 @@ if (App) App.addListener('backButton', () => { if (Ads.showing || busy) return; 
 })().catch(e => { console.error(e); $('bStart').textContent = tr('読み込めませんでした'); $('bHow').textContent = tr('再読み込み'); $('bHow').onclick = () => location.reload(); });
 requestAnimationFrame(tick);
 if (Q.has('dev')) window.K = { p, run, get track() { return track; }, get world() { return world; }, get state() { return state; }, start, frame, step, drive, renderer, camera, get composer() { return composer; }, STAGES, LEN, finish, set god(v) { god = v; }, set bot(v) { bot = v; }, get time() { return time; }, tickTime(d) { time += d; }, halt() { state = 'load'; }, setState(s) { state = s; }, revive }; // @web-only
+$('aPlay').href = 'https://play.google.com/store/apps/details?id=jp.techgym.kumano'; $('aPlay').hidden = !!window.Capacitor; // @web-only

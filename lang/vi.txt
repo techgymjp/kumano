@@ -149,3 +149,4 @@ Xem kết quả
 Số lần hồi sinh: {n}
 Cài đặt quảng cáo
 Chính sách quyền riêng tư
+Ứng dụng Android (Google Play)

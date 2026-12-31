@@ -149,3 +149,4 @@ Lihat hasil
 Hidup lagi: {n}
 Pengaturan iklan
 Kebijakan privasi
+Aplikasi Android (Google Play)

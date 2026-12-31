@@ -149,3 +149,4 @@ Sonucu gör
 Canlanma: {n}
 Reklam ayarları
 Gizlilik politikası
+Android uygulaması (Google Play)
